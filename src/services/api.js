@@ -7,5 +7,5 @@ export const fetchMenu = async () => {
 
   console.log("API RAW:", response.data);
 
-  return response.data; // MUST return .data
+  return response.data; 
 };

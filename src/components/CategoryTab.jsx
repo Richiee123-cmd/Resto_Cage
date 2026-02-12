@@ -1,3 +1,5 @@
+import react from "react";
+
 function CategoryTabs({ categories, selected, setSelected }) {
   return (
     <div className="flex overflow-x-auto whitespace-nowrap border-b bg-white">
